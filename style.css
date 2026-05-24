@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+}
+
+#game-container {
+  position: relative;
+  image-rendering: pixelated;
+  border: 2px solid #333;
+  box-shadow: 0 0 40px rgba(255, 50, 50, 0.15);
+}
+
+canvas {
+  display: block;
+  background: #1a1a2e;
+  width: 960px;
+  height: 540px;
+}
